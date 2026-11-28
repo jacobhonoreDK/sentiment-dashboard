@@ -1,5 +1,5 @@
 window.SCANNER_DATA = {
- "generatedAt": "2026-11-28T13:00:22Z",
+ "generatedAt": "2026-11-28T20:55:52Z",
  "rules": {
   "dte_min": 30,
   "dte_max": 45,
@@ -47,8 +47,8 @@ window.SCANNER_DATA = {
     "exp": "2026-12-31",
     "dte": 33,
     "delta": -0.16,
-    "mid": 3.12,
-    "roc": 27.7,
+    "mid": 3.08,
+    "roc": 27.2,
     "capital": 12500
    },
    "putFails": [
@@ -91,8 +91,8 @@ window.SCANNER_DATA = {
     "exp": "2026-12-31",
     "dte": 33,
     "delta": -0.15,
-    "mid": 10.93,
-    "roc": 36.1,
+    "mid": 10.85,
+    "roc": 35.8,
     "capital": 33500
    },
    "putFails": [
@@ -105,8 +105,8 @@ window.SCANNER_DATA = {
     "exp": "2026-12-31",
     "dte": 33,
     "delta": 0.15,
-    "mid": 6.65,
-    "roc": 17.3,
+    "mid": 6.55,
+    "roc": 17.1,
     "capital": 42454
    },
    "callFails": [
@@ -147,9 +147,9 @@ window.SCANNER_DATA = {
     "strike": 525.0,
     "exp": "2026-12-31",
     "dte": 33,
-    "delta": 0.27,
-    "mid": 6.75,
-    "roc": 15.1,
+    "delta": 0.29,
+    "mid": 7.18,
+    "roc": 16.1,
     "capital": 49285
    },
    "callFails": [
@@ -177,20 +177,20 @@ window.SCANNER_DATA = {
     "exp": "2026-12-31",
     "dte": 33,
     "delta": -0.15,
-    "mid": 8.15,
-    "roc": 16.4,
+    "mid": 8.12,
+    "roc": 16.3,
     "capital": 55000
    },
    "putFails": [
     "RSI 50.3 too high for a put"
    ],
    "call": {
-    "strike": 695.0,
+    "strike": 700.0,
     "exp": "2026-12-31",
     "dte": 33,
-    "delta": 0.24,
-    "mid": 9.52,
-    "roc": 16.8,
+    "delta": 0.23,
+    "mid": 8.95,
+    "roc": 15.7,
     "capital": 62896
    },
    "callFails": [],
@@ -216,8 +216,8 @@ window.SCANNER_DATA = {
     "exp": "2026-12-31",
     "dte": 33,
     "delta": -0.17,
-    "mid": 3.5,
-    "roc": 15.8,
+    "mid": 3.42,
+    "roc": 15.5,
     "capital": 24500
    },
    "putFails": [
@@ -273,8 +273,8 @@ window.SCANNER_DATA = {
     "exp": "2026-12-31",
     "dte": 33,
     "delta": 0.26,
-    "mid": 3.98,
-    "roc": 17.3,
+    "mid": 3.73,
+    "roc": 16.2,
     "capital": 25412
    },
    "callFails": [
@@ -301,9 +301,9 @@ window.SCANNER_DATA = {
     "strike": 345.0,
     "exp": "2026-12-31",
     "dte": 33,
-    "delta": -0.17,
-    "mid": 7.0,
-    "roc": 22.4,
+    "delta": -0.16,
+    "mid": 6.58,
+    "roc": 21.1,
     "capital": 34500
    },
    "putFails": [
@@ -342,24 +342,24 @@ window.SCANNER_DATA = {
    "ivr": 59.3,
    "ivrSource": "optionsanalysissuite.com, as of 2026-11-25",
    "put": {
-    "strike": 150.0,
-    "exp": "2026-12-31",
-    "dte": 33,
-    "delta": -0.19,
-    "mid": 3.77,
-    "roc": 27.8,
-    "capital": 15000
+    "strike": 145.0,
+    "exp": "2027-01-08",
+    "dte": 41,
+    "delta": -0.16,
+    "mid": 3.45,
+    "roc": 21.2,
+    "capital": 14500
    },
    "putFails": [
     "RSI 51.5 too high for a put"
    ],
    "call": {
-    "strike": 195.0,
-    "exp": "2026-12-31",
-    "dte": 33,
-    "delta": 0.23,
-    "mid": 2.92,
-    "roc": 18.7,
+    "strike": 200.0,
+    "exp": "2027-01-08",
+    "dte": 41,
+    "delta": 0.22,
+    "mid": 2.99,
+    "roc": 15.5,
     "capital": 17217
    },
    "callFails": [],
@@ -379,13 +379,13 @@ window.SCANNER_DATA = {
    "ivr": 59.8,
    "ivrSource": "optionsanalysissuite.com, as of 2026-11-25",
    "put": {
-    "strike": 185.0,
-    "exp": "2026-12-31",
-    "dte": 33,
-    "delta": -0.17,
-    "mid": 4.58,
-    "roc": 27.4,
-    "capital": 18500
+    "strike": 180.0,
+    "exp": "2027-01-08",
+    "dte": 41,
+    "delta": -0.16,
+    "mid": 4.88,
+    "roc": 24.1,
+    "capital": 18000
    },
    "putFails": [
     "ADX 20.0 not above 25",
@@ -425,13 +425,13 @@ window.SCANNER_DATA = {
    "ivr": 69.6,
    "ivrSource": "optionsanalysissuite.com, as of 2026-11-25",
    "put": {
-    "strike": 90.0,
-    "exp": "2026-12-31",
-    "dte": 33,
-    "delta": -0.2,
-    "mid": 3.35,
-    "roc": 41.2,
-    "capital": 9000
+    "strike": 85.0,
+    "exp": "2027-01-08",
+    "dte": 41,
+    "delta": -0.16,
+    "mid": 3.08,
+    "roc": 32.3,
+    "capital": 8500
    },
    "putFails": [
     "below 200-day SMA"
@@ -441,8 +441,8 @@ window.SCANNER_DATA = {
     "exp": "2026-12-31",
     "dte": 33,
     "delta": 0.16,
-    "mid": 1.69,
-    "roc": 17.5,
+    "mid": 1.74,
+    "roc": 18.0,
     "capital": 10704
    },
    "callFails": [
@@ -483,8 +483,8 @@ window.SCANNER_DATA = {
     "exp": "2026-12-31",
     "dte": 33,
     "delta": 0.16,
-    "mid": 1.63,
-    "roc": 22.1,
+    "mid": 1.65,
+    "roc": 22.4,
     "capital": 8162
    },
    "callFails": [
@@ -511,8 +511,8 @@ window.SCANNER_DATA = {
     "exp": "2026-12-31",
     "dte": 33,
     "delta": -0.21,
-    "mid": 0.29,
-    "roc": 72.5,
+    "mid": 0.28,
+    "roc": 67.6,
     "capital": 450
    },
    "putFails": [
@@ -556,20 +556,20 @@ window.SCANNER_DATA = {
     "exp": "2026-12-31",
     "dte": 33,
     "delta": -0.15,
-    "mid": 1.55,
-    "roc": 31.2,
+    "mid": 1.52,
+    "roc": 30.6,
     "capital": 5500
    },
    "putFails": [
     "below 200-day SMA"
    ],
    "call": {
-    "strike": 84.0,
+    "strike": 83.0,
     "exp": "2026-12-31",
     "dte": 33,
-    "delta": 0.16,
-    "mid": 1.02,
-    "roc": 16.6,
+    "delta": 0.18,
+    "mid": 1.14,
+    "roc": 18.6,
     "capital": 6792
    },
    "callFails": [
@@ -580,31 +580,14 @@ window.SCANNER_DATA = {
  ],
  "trades": [
   {
-   "ticker": "PLTR",
+   "ticker": "META",
    "strategy": "Covered Call",
-   "strike": 195.0,
+   "strike": 700.0,
    "exp": "2026-12-31",
    "dte": 33,
    "delta": 0.23,
-   "mid": 2.92,
-   "roc": 18.7,
-   "capital": 17217,
-   "ivr": 59.3,
-   "rsi": 51.5,
-   "adx": 26.4,
-   "price": 172.17,
-   "sma50": 182.46,
-   "sma200": 154.48
-  },
-  {
-   "ticker": "META",
-   "strategy": "Covered Call",
-   "strike": 695.0,
-   "exp": "2026-12-31",
-   "dte": 33,
-   "delta": 0.24,
-   "mid": 9.52,
-   "roc": 16.8,
+   "mid": 8.95,
+   "roc": 15.7,
    "capital": 62896,
    "ivr": 67.7,
    "rsi": 50.3,
@@ -612,6 +595,23 @@ window.SCANNER_DATA = {
    "price": 628.96,
    "sma50": 671.35,
    "sma200": 627.33
+  },
+  {
+   "ticker": "PLTR",
+   "strategy": "Covered Call",
+   "strike": 200.0,
+   "exp": "2027-01-08",
+   "dte": 41,
+   "delta": 0.22,
+   "mid": 2.99,
+   "roc": 15.5,
+   "capital": 17217,
+   "ivr": 59.3,
+   "rsi": 51.5,
+   "adx": 26.4,
+   "price": 172.17,
+   "sma50": 182.46,
+   "sma200": 154.48
   }
  ],
  "errors": [

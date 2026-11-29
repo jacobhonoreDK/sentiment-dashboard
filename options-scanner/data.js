@@ -1,5 +1,5 @@
 window.SCANNER_DATA = {
- "generatedAt": "2026-11-28T20:55:52Z",
+ "generatedAt": "2026-11-29T02:05:53Z",
  "rules": {
   "dte_min": 30,
   "dte_max": 45,
@@ -60,7 +60,7 @@ window.SCANNER_DATA = {
     "strike": 185.0,
     "exp": "2026-12-31",
     "dte": 33,
-    "delta": 0.15,
+    "delta": 0.16,
     "mid": 2.08,
     "roc": 15.3,
     "capital": 15049
@@ -104,7 +104,7 @@ window.SCANNER_DATA = {
     "strike": 540.0,
     "exp": "2026-12-31",
     "dte": 33,
-    "delta": 0.15,
+    "delta": 0.16,
     "mid": 6.55,
     "roc": 17.1,
     "capital": 42454
@@ -176,7 +176,7 @@ window.SCANNER_DATA = {
     "strike": 550.0,
     "exp": "2026-12-31",
     "dte": 33,
-    "delta": -0.15,
+    "delta": -0.16,
     "mid": 8.12,
     "roc": 16.3,
     "capital": 55000
@@ -229,7 +229,7 @@ window.SCANNER_DATA = {
     "strike": 295.0,
     "exp": "2026-12-31",
     "dte": 33,
-    "delta": 0.29,
+    "delta": 0.3,
     "mid": 4.9,
     "roc": 19.7,
     "capital": 27496
@@ -259,7 +259,7 @@ window.SCANNER_DATA = {
     "strike": 230.0,
     "exp": "2026-12-31",
     "dte": 33,
-    "delta": -0.19,
+    "delta": -0.2,
     "mid": 3.77,
     "roc": 18.2,
     "capital": 23000
@@ -555,7 +555,7 @@ window.SCANNER_DATA = {
     "strike": 55.0,
     "exp": "2026-12-31",
     "dte": 33,
-    "delta": -0.15,
+    "delta": -0.16,
     "mid": 1.52,
     "roc": 30.6,
     "capital": 5500

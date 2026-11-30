@@ -1,5 +1,5 @@
 window.SCANNER_DATA = {
- "generatedAt": "2026-11-30T01:27:41Z",
+ "generatedAt": "2026-11-30T11:37:28Z",
  "rules": {
   "dte_min": 30,
   "dte_max": 45,
@@ -42,32 +42,18 @@ window.SCANNER_DATA = {
    "chainSource": "Yahoo",
    "ivr": 96.2,
    "ivrSource": "optionsanalysissuite.com, as of 2026-11-25",
-   "put": {
-    "strike": 125.0,
-    "exp": "2026-12-31",
-    "dte": 32,
-    "delta": -0.16,
-    "mid": 3.08,
-    "roc": 28.1,
-    "capital": 12500
-   },
+   "put": null,
    "putFails": [
     "below 200-day SMA",
     "next earnings date unavailable",
-    "RSI 38.1 too high for a put"
+    "RSI 38.1 too high for a put",
+    "no liquid contract in the delta and DTE window"
    ],
-   "call": {
-    "strike": 185.0,
-    "exp": "2026-12-31",
-    "dte": 32,
-    "delta": 0.16,
-    "mid": 2.08,
-    "roc": 15.8,
-    "capital": 15049
-   },
+   "call": null,
    "callFails": [
     "below 200-day SMA",
-    "next earnings date unavailable"
+    "next earnings date unavailable",
+    "no liquid contract in the delta and DTE window"
    ],
    "result": "Fail"
   },
@@ -86,32 +72,18 @@ window.SCANNER_DATA = {
    "chainSource": "Yahoo",
    "ivr": 91.3,
    "ivrSource": "optionsanalysissuite.com, as of 2026-11-25",
-   "put": {
-    "strike": 335.0,
-    "exp": "2026-12-31",
-    "dte": 32,
-    "delta": -0.15,
-    "mid": 10.85,
-    "roc": 36.9,
-    "capital": 33500
-   },
+   "put": null,
    "putFails": [
     "below 200-day SMA",
     "ADX 21.4 not above 25",
-    "RSI 40.8 too high for a put"
+    "RSI 40.8 too high for a put",
+    "no liquid contract in the delta and DTE window"
    ],
-   "call": {
-    "strike": 540.0,
-    "exp": "2026-12-31",
-    "dte": 32,
-    "delta": 0.16,
-    "mid": 6.55,
-    "roc": 17.6,
-    "capital": 42454
-   },
+   "call": null,
    "callFails": [
     "below 200-day SMA",
-    "ADX 21.4 not above 25"
+    "ADX 21.4 not above 25",
+    "no liquid contract in the delta and DTE window"
    ],
    "result": "Fail"
   },
@@ -130,30 +102,16 @@ window.SCANNER_DATA = {
    "chainSource": "Yahoo",
    "ivr": 62.8,
    "ivrSource": "optionsanalysissuite.com, as of 2026-11-25",
-   "put": {
-    "strike": 450.0,
-    "exp": "2026-12-31",
-    "dte": 32,
-    "delta": -0.19,
-    "mid": 6.28,
-    "roc": 15.9,
-    "capital": 45000
-   },
+   "put": null,
    "putFails": [
     "ADX 19.2 not above 25",
-    "RSI 40.4 too high for a put"
+    "RSI 40.4 too high for a put",
+    "no liquid contract in the delta and DTE window"
    ],
-   "call": {
-    "strike": 525.0,
-    "exp": "2026-12-31",
-    "dte": 32,
-    "delta": 0.29,
-    "mid": 7.18,
-    "roc": 16.6,
-    "capital": 49285
-   },
+   "call": null,
    "callFails": [
-    "ADX 19.2 not above 25"
+    "ADX 19.2 not above 25",
+    "no liquid contract in the delta and DTE window"
    ],
    "result": "Fail"
   },
@@ -172,29 +130,16 @@ window.SCANNER_DATA = {
    "chainSource": "Yahoo",
    "ivr": 67.7,
    "ivrSource": "optionsanalysissuite.com, as of 2026-11-25",
-   "put": {
-    "strike": 550.0,
-    "exp": "2026-12-31",
-    "dte": 32,
-    "delta": -0.16,
-    "mid": 8.12,
-    "roc": 16.9,
-    "capital": 55000
-   },
+   "put": null,
    "putFails": [
-    "RSI 50.3 too high for a put"
+    "RSI 50.3 too high for a put",
+    "no liquid contract in the delta and DTE window"
    ],
-   "call": {
-    "strike": 700.0,
-    "exp": "2026-12-31",
-    "dte": 32,
-    "delta": 0.23,
-    "mid": 8.95,
-    "roc": 16.2,
-    "capital": 62896
-   },
-   "callFails": [],
-   "result": "Qualifies"
+   "call": null,
+   "callFails": [
+    "no liquid contract in the delta and DTE window"
+   ],
+   "result": "Fail"
   },
   {
    "ticker": "GOOGL",
@@ -211,32 +156,18 @@ window.SCANNER_DATA = {
    "chainSource": "Yahoo",
    "ivr": 70.6,
    "ivrSource": "optionsanalysissuite.com, as of 2026-11-25",
-   "put": {
-    "strike": 245.0,
-    "exp": "2026-12-31",
-    "dte": 32,
-    "delta": -0.17,
-    "mid": 3.42,
-    "roc": 15.9,
-    "capital": 24500
-   },
+   "put": null,
    "putFails": [
     "below 200-day SMA",
     "ADX 22.1 not above 25",
-    "RSI 38.3 too high for a put"
+    "RSI 38.3 too high for a put",
+    "no liquid contract in the delta and DTE window"
    ],
-   "call": {
-    "strike": 300.0,
-    "exp": "2027-01-08",
-    "dte": 40,
-    "delta": 0.27,
-    "mid": 4.58,
-    "roc": 15.2,
-    "capital": 27496
-   },
+   "call": null,
    "callFails": [
     "below 200-day SMA",
-    "ADX 22.1 not above 25"
+    "ADX 22.1 not above 25",
+    "no liquid contract in the delta and DTE window"
    ],
    "result": "Fail"
   },
@@ -255,30 +186,16 @@ window.SCANNER_DATA = {
    "chainSource": "Yahoo",
    "ivr": 65.8,
    "ivrSource": "optionsanalysissuite.com, as of 2026-11-25",
-   "put": {
-    "strike": 225.0,
-    "exp": "2026-12-31",
-    "dte": 32,
-    "delta": -0.16,
-    "mid": 3.01,
-    "roc": 15.3,
-    "capital": 22500
-   },
+   "put": null,
    "putFails": [
     "ADX 9.9 not above 25",
-    "RSI 48.6 too high for a put"
+    "RSI 48.6 too high for a put",
+    "no liquid contract in the delta and DTE window"
    ],
-   "call": {
-    "strike": 275.0,
-    "exp": "2026-12-31",
-    "dte": 32,
-    "delta": 0.26,
-    "mid": 3.73,
-    "roc": 16.7,
-    "capital": 25412
-   },
+   "call": null,
    "callFails": [
-    "ADX 9.9 not above 25"
+    "ADX 9.9 not above 25",
+    "no liquid contract in the delta and DTE window"
    ],
    "result": "Fail"
   },
@@ -297,32 +214,18 @@ window.SCANNER_DATA = {
    "chainSource": "Yahoo",
    "ivr": 76.3,
    "ivrSource": "optionsanalysissuite.com, as of 2026-11-25",
-   "put": {
-    "strike": 345.0,
-    "exp": "2026-12-31",
-    "dte": 32,
-    "delta": -0.16,
-    "mid": 6.58,
-    "roc": 21.7,
-    "capital": 34500
-   },
+   "put": null,
    "putFails": [
     "ADX 10.8 not above 25",
     "PEG 4.50 outside 0 to 2.5",
-    "RSI 56.4 too high for a put"
+    "RSI 56.4 too high for a put",
+    "no liquid contract in the delta and DTE window"
    ],
-   "call": {
-    "strike": 455.0,
-    "exp": "2026-12-31",
-    "dte": 32,
-    "delta": 0.2,
-    "mid": 5.38,
-    "roc": 15.3,
-    "capital": 40000
-   },
+   "call": null,
    "callFails": [
     "ADX 10.8 not above 25",
-    "PEG 4.50 outside 0 to 2.5"
+    "PEG 4.50 outside 0 to 2.5",
+    "no liquid contract in the delta and DTE window"
    ],
    "result": "Fail"
   },
@@ -341,29 +244,16 @@ window.SCANNER_DATA = {
    "chainSource": "Yahoo",
    "ivr": 59.3,
    "ivrSource": "optionsanalysissuite.com, as of 2026-11-25",
-   "put": {
-    "strike": 145.0,
-    "exp": "2027-01-08",
-    "dte": 40,
-    "delta": -0.16,
-    "mid": 3.45,
-    "roc": 21.7,
-    "capital": 14500
-   },
+   "put": null,
    "putFails": [
-    "RSI 51.5 too high for a put"
+    "RSI 51.5 too high for a put",
+    "no liquid contract in the delta and DTE window"
    ],
-   "call": {
-    "strike": 200.0,
-    "exp": "2027-01-08",
-    "dte": 40,
-    "delta": 0.22,
-    "mid": 2.99,
-    "roc": 15.8,
-    "capital": 17217
-   },
-   "callFails": [],
-   "result": "Qualifies"
+   "call": null,
+   "callFails": [
+    "no liquid contract in the delta and DTE window"
+   ],
+   "result": "Fail"
   },
   {
    "ticker": "CRWD",
@@ -378,34 +268,20 @@ window.SCANNER_DATA = {
    "chainSource": "Yahoo",
    "ivr": 59.8,
    "ivrSource": "optionsanalysissuite.com, as of 2026-11-25",
-   "put": {
-    "strike": 180.0,
-    "exp": "2027-01-08",
-    "dte": 40,
-    "delta": -0.16,
-    "mid": 4.88,
-    "roc": 24.7,
-    "capital": 18000
-   },
+   "put": null,
    "putFails": [
     "ADX 20.0 not above 25",
     "PEG 5.92 outside 0 to 2.5",
     "next earnings date unavailable",
-    "RSI 43.1 too high for a put"
+    "RSI 43.1 too high for a put",
+    "no liquid contract in the delta and DTE window"
    ],
-   "call": {
-    "strike": 255.0,
-    "exp": "2026-12-31",
-    "dte": 32,
-    "delta": 0.19,
-    "mid": 3.45,
-    "roc": 18.1,
-    "capital": 21720
-   },
+   "call": null,
    "callFails": [
     "ADX 20.0 not above 25",
     "PEG 5.92 outside 0 to 2.5",
-    "next earnings date unavailable"
+    "next earnings date unavailable",
+    "no liquid contract in the delta and DTE window"
    ],
    "result": "Fail"
   },
@@ -424,29 +300,15 @@ window.SCANNER_DATA = {
    "chainSource": "Yahoo",
    "ivr": 69.6,
    "ivrSource": "optionsanalysissuite.com, as of 2026-11-25",
-   "put": {
-    "strike": 85.0,
-    "exp": "2027-01-08",
-    "dte": 40,
-    "delta": -0.16,
-    "mid": 3.08,
-    "roc": 33.1,
-    "capital": 8500
-   },
+   "put": null,
    "putFails": [
-    "below 200-day SMA"
+    "below 200-day SMA",
+    "no liquid contract in the delta and DTE window"
    ],
-   "call": {
-    "strike": 135.0,
-    "exp": "2026-12-31",
-    "dte": 32,
-    "delta": 0.16,
-    "mid": 1.74,
-    "roc": 18.5,
-    "capital": 10704
-   },
+   "call": null,
    "callFails": [
-    "below 200-day SMA"
+    "below 200-day SMA",
+    "no liquid contract in the delta and DTE window"
    ],
    "result": "Fail"
   },
@@ -465,31 +327,17 @@ window.SCANNER_DATA = {
    "chainSource": "Yahoo",
    "ivr": 66.6,
    "ivrSource": "optionsanalysissuite.com, as of 2026-11-25",
-   "put": {
-    "strike": 65.0,
-    "exp": "2026-12-31",
-    "dte": 32,
-    "delta": -0.19,
-    "mid": 3.35,
-    "roc": 58.8,
-    "capital": 6500
-   },
+   "put": null,
    "putFails": [
     "below 200-day SMA",
-    "PEG unavailable"
+    "PEG unavailable",
+    "no liquid contract in the delta and DTE window"
    ],
-   "call": {
-    "strike": 110.0,
-    "exp": "2026-12-31",
-    "dte": 32,
-    "delta": 0.16,
-    "mid": 1.65,
-    "roc": 23.1,
-    "capital": 8162
-   },
+   "call": null,
    "callFails": [
     "below 200-day SMA",
-    "PEG unavailable"
+    "PEG unavailable",
+    "no liquid contract in the delta and DTE window"
    ],
    "result": "Fail"
   },
@@ -506,33 +354,19 @@ window.SCANNER_DATA = {
    "chainSource": "Yahoo",
    "ivr": 69.2,
    "ivrSource": "optionsanalysissuite.com, as of 2026-11-25",
-   "put": {
-    "strike": 4.5,
-    "exp": "2026-12-31",
-    "dte": 32,
-    "delta": -0.21,
-    "mid": 0.28,
-    "roc": 69.7,
-    "capital": 450
-   },
+   "put": null,
    "putFails": [
     "below 200-day SMA",
     "PEG unavailable",
-    "next earnings date unavailable"
+    "next earnings date unavailable",
+    "no liquid contract in the delta and DTE window"
    ],
-   "call": {
-    "strike": 8.0,
-    "exp": "2026-12-31",
-    "dte": 32,
-    "delta": 0.16,
-    "mid": 0.12,
-    "roc": 25.5,
-    "capital": 559
-   },
+   "call": null,
    "callFails": [
     "below 200-day SMA",
     "PEG unavailable",
-    "next earnings date unavailable"
+    "next earnings date unavailable",
+    "no liquid contract in the delta and DTE window"
    ],
    "result": "Fail"
   },
@@ -551,69 +385,20 @@ window.SCANNER_DATA = {
    "chainSource": "Yahoo",
    "ivr": 60.7,
    "ivrSource": "optionsanalysissuite.com, as of 2026-11-25",
-   "put": {
-    "strike": 55.0,
-    "exp": "2026-12-31",
-    "dte": 32,
-    "delta": -0.16,
-    "mid": 1.52,
-    "roc": 31.5,
-    "capital": 5500
-   },
+   "put": null,
    "putFails": [
-    "below 200-day SMA"
+    "below 200-day SMA",
+    "no liquid contract in the delta and DTE window"
    ],
-   "call": {
-    "strike": 83.0,
-    "exp": "2026-12-31",
-    "dte": 32,
-    "delta": 0.18,
-    "mid": 1.14,
-    "roc": 19.1,
-    "capital": 6792
-   },
+   "call": null,
    "callFails": [
-    "below 200-day SMA"
+    "below 200-day SMA",
+    "no liquid contract in the delta and DTE window"
    ],
    "result": "Fail"
   }
  ],
- "trades": [
-  {
-   "ticker": "META",
-   "strategy": "Covered Call",
-   "strike": 700.0,
-   "exp": "2026-12-31",
-   "dte": 32,
-   "delta": 0.23,
-   "mid": 8.95,
-   "roc": 16.2,
-   "capital": 62896,
-   "ivr": 67.7,
-   "rsi": 50.3,
-   "adx": 26.6,
-   "price": 628.96,
-   "sma50": 671.35,
-   "sma200": 627.33
-  },
-  {
-   "ticker": "PLTR",
-   "strategy": "Covered Call",
-   "strike": 200.0,
-   "exp": "2027-01-08",
-   "dte": 40,
-   "delta": 0.22,
-   "mid": 2.99,
-   "roc": 15.8,
-   "capital": 17217,
-   "ivr": 59.3,
-   "rsi": 51.5,
-   "adx": 26.4,
-   "price": 172.17,
-   "sma50": 182.46,
-   "sma200": 154.48
-  }
- ],
+ "trades": [],
  "errors": [
   "NVDA: CBOE chain (403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/options/NVDA.json)",
   "AMD: CBOE chain (403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/options/AMD.json)",

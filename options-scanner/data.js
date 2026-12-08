@@ -1,5 +1,5 @@
 window.SCANNER_DATA = {
- "generatedAt": "2026-12-08T13:15:05Z",
+ "generatedAt": "2026-12-08T13:52:04Z",
  "rules": {
   "dte_min": 30,
   "dte_max": 45,
@@ -42,15 +42,15 @@ window.SCANNER_DATA = {
     "2027-02-24"
    ],
    "chainSource": "Yahoo",
-   "ivr": 75.1,
-   "ivrSource": "optionsanalysissuite.com, as of 2026-12-04",
+   "ivr": 90.1,
+   "ivrSource": "optionsanalysissuite.com, as of 2026-12-07",
    "put": {
     "strike": 110.0,
     "exp": "2027-01-08",
     "dte": 31,
     "delta": -0.16,
-    "mid": 2.7,
-    "roc": 28.8,
+    "mid": 2.65,
+    "roc": 28.4,
     "capital": 11000
    },
    "putFails": [
@@ -61,7 +61,7 @@ window.SCANNER_DATA = {
     "exp": "2027-01-15",
     "dte": 38,
     "delta": 0.17,
-    "mid": 2.24,
+    "mid": 2.23,
     "roc": 16.4,
     "capital": 13087
    },
@@ -83,15 +83,15 @@ window.SCANNER_DATA = {
     "2027-02-02"
    ],
    "chainSource": "Yahoo",
-   "ivr": 56.1,
-   "ivrSource": "optionsanalysissuite.com, as of 2026-12-04",
+   "ivr": 64.1,
+   "ivrSource": "optionsanalysissuite.com, as of 2026-12-07",
    "put": {
     "strike": 350.0,
     "exp": "2027-01-15",
     "dte": 38,
-    "delta": -0.15,
-    "mid": 9.45,
-    "roc": 25.9,
+    "delta": -0.16,
+    "mid": 10.12,
+    "roc": 27.8,
     "capital": 35000
    },
    "putFails": [
@@ -101,12 +101,12 @@ window.SCANNER_DATA = {
     "RSI 42.9 too high for a put"
    ],
    "call": {
-    "strike": 550.0,
+    "strike": 560.0,
     "exp": "2027-01-15",
     "dte": 38,
-    "delta": 0.18,
-    "mid": 8.65,
-    "roc": 19.4,
+    "delta": 0.15,
+    "mid": 7.15,
+    "roc": 16.0,
     "capital": 42869
    },
    "callFails": [
@@ -129,19 +129,25 @@ window.SCANNER_DATA = {
     "2027-01-27"
    ],
    "chainSource": "Yahoo",
-   "ivr": 57.9,
-   "ivrSource": "optionsanalysissuite.com, as of 2026-12-04",
-   "put": null,
-   "putFails": [
-    "no liquid contract in the delta and DTE window"
-   ],
-   "call": {
-    "strike": 500.0,
+   "ivr": 63.5,
+   "ivrSource": "optionsanalysissuite.com, as of 2026-12-07",
+   "put": {
+    "strike": 435.0,
     "exp": "2027-01-15",
     "dte": 38,
-    "delta": 0.26,
-    "mid": 7.25,
-    "roc": 15.2,
+    "delta": -0.3,
+    "mid": 10.65,
+    "roc": 23.5,
+    "capital": 43500
+   },
+   "putFails": [],
+   "call": {
+    "strike": 495.0,
+    "exp": "2027-01-15",
+    "dte": 38,
+    "delta": 0.28,
+    "mid": 8.1,
+    "roc": 17.0,
     "capital": 45857
    },
    "callFails": [],
@@ -160,28 +166,28 @@ window.SCANNER_DATA = {
     "2027-01-27"
    ],
    "chainSource": "Yahoo",
-   "ivr": 54.0,
-   "ivrSource": "optionsanalysissuite.com, as of 2026-12-04",
+   "ivr": 60.4,
+   "ivrSource": "optionsanalysissuite.com, as of 2026-12-07",
    "put": {
-    "strike": 585.0,
+    "strike": 590.0,
     "exp": "2027-01-08",
     "dte": 31,
-    "delta": -0.17,
-    "mid": 7.53,
-    "roc": 15.1,
-    "capital": 58500
+    "delta": -0.18,
+    "mid": 7.9,
+    "roc": 15.8,
+    "capital": 59000
    },
    "putFails": [
     "ADX 19.9 not above 25",
     "RSI 55.1 too high for a put"
    ],
    "call": {
-    "strike": 740.0,
+    "strike": 745.0,
     "exp": "2027-01-08",
     "dte": 31,
-    "delta": 0.21,
-    "mid": 9.12,
-    "roc": 16.5,
+    "delta": 0.2,
+    "mid": 8.3,
+    "roc": 15.0,
     "capital": 65060
    },
    "callFails": [
@@ -202,8 +208,8 @@ window.SCANNER_DATA = {
     "2027-02-03"
    ],
    "chainSource": "Yahoo",
-   "ivr": 55.9,
-   "ivrSource": "optionsanalysissuite.com, as of 2026-12-04",
+   "ivr": 65.8,
+   "ivrSource": "optionsanalysissuite.com, as of 2026-12-07",
    "put": null,
    "putFails": [
     "below 200-day SMA",
@@ -239,8 +245,8 @@ window.SCANNER_DATA = {
     "2027-02-04"
    ],
    "chainSource": "Yahoo",
-   "ivr": 42.7,
-   "ivrSource": "optionsanalysissuite.com, as of 2026-12-04",
+   "ivr": 48.7,
+   "ivrSource": "optionsanalysissuite.com, as of 2026-12-07",
    "put": {
     "strike": 240.0,
     "exp": "2027-01-15",
@@ -255,17 +261,16 @@ window.SCANNER_DATA = {
     "RSI 48.6 too high for a put"
    ],
    "call": {
-    "strike": 280.0,
+    "strike": 275.0,
     "exp": "2027-01-15",
     "dte": 38,
-    "delta": 0.24,
-    "mid": 3.77,
-    "roc": 14.2,
+    "delta": 0.3,
+    "mid": 4.85,
+    "roc": 18.3,
     "capital": 25526
    },
    "callFails": [
-    "ADX 8.5 not above 25",
-    "best ROC 14.2% below 15%"
+    "ADX 8.5 not above 25"
    ],
    "result": "Fail"
   },
@@ -282,8 +287,8 @@ window.SCANNER_DATA = {
     "2027-01-27"
    ],
    "chainSource": "Yahoo",
-   "ivr": 41.1,
-   "ivrSource": "optionsanalysissuite.com, as of 2026-12-04",
+   "ivr": 49.0,
+   "ivrSource": "optionsanalysissuite.com, as of 2026-12-07",
    "put": {
     "strike": 315.0,
     "exp": "2027-01-15",
@@ -304,8 +309,8 @@ window.SCANNER_DATA = {
     "exp": "2027-01-15",
     "dte": 38,
     "delta": 0.27,
-    "mid": 7.02,
-    "roc": 18.3,
+    "mid": 7.07,
+    "roc": 18.5,
     "capital": 36812
    },
    "callFails": [
@@ -328,28 +333,28 @@ window.SCANNER_DATA = {
     "2027-02-01"
    ],
    "chainSource": "Yahoo",
-   "ivr": 39.0,
-   "ivrSource": "optionsanalysissuite.com, as of 2026-12-04",
+   "ivr": 48.8,
+   "ivrSource": "optionsanalysissuite.com, as of 2026-12-07",
    "put": {
-    "strike": 155.0,
+    "strike": 150.0,
     "exp": "2027-01-15",
     "dte": 38,
-    "delta": -0.19,
-    "mid": 3.83,
-    "roc": 23.7,
-    "capital": 15500
+    "delta": -0.15,
+    "mid": 3.04,
+    "roc": 19.5,
+    "capital": 15000
    },
    "putFails": [
     "ADX 18.9 not above 25",
     "RSI 53.6 too high for a put"
    ],
    "call": {
-    "strike": 210.0,
+    "strike": 200.0,
     "exp": "2027-01-15",
     "dte": 38,
-    "delta": 0.19,
-    "mid": 2.82,
-    "roc": 15.3,
+    "delta": 0.28,
+    "mid": 4.62,
+    "roc": 25.0,
     "capital": 17756
    },
    "callFails": [
@@ -370,8 +375,8 @@ window.SCANNER_DATA = {
     "2027-03-02"
    ],
    "chainSource": "Yahoo",
-   "ivr": 58.1,
-   "ivrSource": "optionsanalysissuite.com, as of 2026-12-04",
+   "ivr": 58.5,
+   "ivrSource": "optionsanalysissuite.com, as of 2026-12-07",
    "put": null,
    "putFails": [
     "ADX 16.5 not above 25",
@@ -400,8 +405,8 @@ window.SCANNER_DATA = {
     "2027-02-11"
    ],
    "chainSource": "Yahoo",
-   "ivr": 100.0,
-   "ivrSource": "optionsanalysissuite.com, as of 2026-12-04",
+   "ivr": 79.7,
+   "ivrSource": "optionsanalysissuite.com, as of 2026-12-07",
    "put": null,
    "putFails": [
     "below 200-day SMA",
@@ -429,8 +434,8 @@ window.SCANNER_DATA = {
     "2027-02-04"
    ],
    "chainSource": "Yahoo",
-   "ivr": 100.0,
-   "ivrSource": "optionsanalysissuite.com, as of 2026-12-04",
+   "ivr": 73.2,
+   "ivrSource": "optionsanalysissuite.com, as of 2026-12-07",
    "put": null,
    "putFails": [
     "below 200-day SMA",
@@ -458,8 +463,8 @@ window.SCANNER_DATA = {
     "2027-02-25"
    ],
    "chainSource": "Yahoo",
-   "ivr": 61.7,
-   "ivrSource": "optionsanalysissuite.com, as of 2026-12-04",
+   "ivr": 78.6,
+   "ivrSource": "optionsanalysissuite.com, as of 2026-12-07",
    "put": null,
    "putFails": [
     "below 200-day SMA",
@@ -487,8 +492,8 @@ window.SCANNER_DATA = {
     "2027-02-10"
    ],
    "chainSource": "Yahoo",
-   "ivr": 55.3,
-   "ivrSource": "optionsanalysissuite.com, as of 2026-12-04",
+   "ivr": 55.2,
+   "ivrSource": "optionsanalysissuite.com, as of 2026-12-07",
    "put": {
     "strike": 60.0,
     "exp": "2027-01-15",
@@ -513,15 +518,32 @@ window.SCANNER_DATA = {
  "trades": [
   {
    "ticker": "MSFT",
-   "strategy": "Covered Call",
-   "strike": 500.0,
+   "strategy": "Cash-Secured Put",
+   "strike": 435.0,
    "exp": "2027-01-15",
    "dte": 38,
-   "delta": 0.26,
-   "mid": 7.25,
-   "roc": 15.2,
+   "delta": -0.3,
+   "mid": 10.65,
+   "roc": 23.5,
+   "capital": 43500,
+   "ivr": 63.5,
+   "rsi": 32.5,
+   "adx": 25.6,
+   "price": 458.57,
+   "sma50": 515.59,
+   "sma200": 447.43
+  },
+  {
+   "ticker": "MSFT",
+   "strategy": "Covered Call",
+   "strike": 495.0,
+   "exp": "2027-01-15",
+   "dte": 38,
+   "delta": 0.28,
+   "mid": 8.1,
+   "roc": 17.0,
    "capital": 45857,
-   "ivr": 57.9,
+   "ivr": 63.5,
    "rsi": 32.5,
    "adx": 25.6,
    "price": 458.57,

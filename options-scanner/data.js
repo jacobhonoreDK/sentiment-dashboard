@@ -1,5 +1,5 @@
 window.SCANNER_DATA = {
- "generatedAt": "2026-12-20T00:59:30Z",
+ "generatedAt": "2026-12-20T06:22:01Z",
  "rules": {
   "dte_min": 30,
   "dte_max": 45,
@@ -47,10 +47,10 @@ window.SCANNER_DATA = {
    "put": {
     "strike": 120.0,
     "exp": "2027-01-29",
-    "dte": 41,
+    "dte": 40,
     "delta": -0.16,
     "mid": 2.5,
-    "roc": 18.5,
+    "roc": 19.0,
     "capital": 12000
    },
    "putFails": [
@@ -60,10 +60,10 @@ window.SCANNER_DATA = {
    "call": {
     "strike": 165.0,
     "exp": "2027-01-22",
-    "dte": 34,
+    "dte": 33,
     "delta": 0.19,
     "mid": 2.08,
-    "roc": 15.8,
+    "roc": 16.3,
     "capital": 14122
    },
    "callFails": [
@@ -89,10 +89,10 @@ window.SCANNER_DATA = {
    "put": {
     "strike": 430.0,
     "exp": "2027-01-22",
-    "dte": 34,
+    "dte": 33,
     "delta": -0.15,
     "mid": 9.05,
-    "roc": 22.6,
+    "roc": 23.3,
     "capital": 43000
    },
    "putFails": [
@@ -103,10 +103,10 @@ window.SCANNER_DATA = {
    "call": {
     "strike": 615.0,
     "exp": "2027-01-22",
-    "dte": 34,
+    "dte": 33,
     "delta": 0.17,
     "mid": 7.4,
-    "roc": 15.5,
+    "roc": 16.0,
     "capital": 51284
    },
    "callFails": [
@@ -133,10 +133,10 @@ window.SCANNER_DATA = {
    "put": {
     "strike": 425.0,
     "exp": "2027-01-22",
-    "dte": 34,
+    "dte": 33,
     "delta": -0.25,
     "mid": 7.28,
-    "roc": 18.4,
+    "roc": 18.9,
     "capital": 42500
    },
    "putFails": [
@@ -145,10 +145,10 @@ window.SCANNER_DATA = {
    "call": {
     "strike": 480.0,
     "exp": "2027-01-22",
-    "dte": 34,
-    "delta": 0.3,
+    "dte": 33,
+    "delta": 0.29,
     "mid": 6.7,
-    "roc": 15.9,
+    "roc": 16.4,
     "capital": 45215
    },
    "callFails": [],
@@ -172,10 +172,10 @@ window.SCANNER_DATA = {
    "put": {
     "strike": 650.0,
     "exp": "2027-01-22",
-    "dte": 34,
+    "dte": 33,
     "delta": -0.19,
     "mid": 9.45,
-    "roc": 15.6,
+    "roc": 16.1,
     "capital": 65000
    },
    "putFails": [
@@ -185,10 +185,10 @@ window.SCANNER_DATA = {
    "call": {
     "strike": 770.0,
     "exp": "2027-01-22",
-    "dte": 34,
-    "delta": 0.27,
+    "dte": 33,
+    "delta": 0.26,
     "mid": 10.97,
-    "roc": 16.5,
+    "roc": 17.0,
     "capital": 71246
    },
    "callFails": [
@@ -214,10 +214,10 @@ window.SCANNER_DATA = {
    "put": {
     "strike": 265.0,
     "exp": "2027-01-22",
-    "dte": 34,
+    "dte": 33,
     "delta": -0.24,
     "mid": 4.33,
-    "roc": 17.5,
+    "roc": 18.1,
     "capital": 26500
    },
    "putFails": [
@@ -228,10 +228,10 @@ window.SCANNER_DATA = {
    "call": {
     "strike": 305.0,
     "exp": "2027-01-29",
-    "dte": 41,
+    "dte": 40,
     "delta": 0.28,
     "mid": 4.83,
-    "roc": 15.2,
+    "roc": 15.6,
     "capital": 28249
    },
    "callFails": [
@@ -258,10 +258,10 @@ window.SCANNER_DATA = {
    "put": {
     "strike": 250.0,
     "exp": "2027-01-22",
-    "dte": 34,
+    "dte": 33,
     "delta": -0.25,
     "mid": 4.08,
-    "roc": 17.5,
+    "roc": 18.0,
     "capital": 25000
    },
    "putFails": [
@@ -271,10 +271,10 @@ window.SCANNER_DATA = {
    "call": {
     "strike": 280.0,
     "exp": "2027-01-22",
-    "dte": 34,
-    "delta": 0.3,
+    "dte": 33,
+    "delta": 0.29,
     "mid": 3.9,
-    "roc": 15.8,
+    "roc": 16.3,
     "capital": 26438
    },
    "callFails": [
@@ -298,13 +298,13 @@ window.SCANNER_DATA = {
    "ivr": 27.9,
    "ivrSource": "optionsanalysissuite.com, as of 2026-12-17",
    "put": {
-    "strike": 355.0,
+    "strike": 350.0,
     "exp": "2027-01-22",
-    "dte": 34,
-    "delta": -0.19,
-    "mid": 5.9,
-    "roc": 17.8,
-    "capital": 35500
+    "dte": 33,
+    "delta": -0.16,
+    "mid": 4.75,
+    "roc": 15.0,
+    "capital": 35000
    },
    "putFails": [
     "ADX 13.7 not above 25",
@@ -313,12 +313,12 @@ window.SCANNER_DATA = {
     "RSI 55.3 too high for a put"
    ],
    "call": {
-    "strike": 430.0,
+    "strike": 435.0,
     "exp": "2027-01-22",
-    "dte": 34,
-    "delta": 0.26,
-    "mid": 6.38,
-    "roc": 17.4,
+    "dte": 33,
+    "delta": 0.22,
+    "mid": 5.35,
+    "roc": 15.0,
     "capital": 39333
    },
    "callFails": [
@@ -346,10 +346,10 @@ window.SCANNER_DATA = {
    "put": {
     "strike": 175.0,
     "exp": "2027-01-29",
-    "dte": 41,
-    "delta": -0.16,
+    "dte": 40,
+    "delta": -0.15,
     "mid": 3.27,
-    "roc": 16.6,
+    "roc": 17.1,
     "capital": 17500
    },
    "putFails": [
@@ -359,11 +359,11 @@ window.SCANNER_DATA = {
    ],
    "call": {
     "strike": 230.0,
-    "exp": "2027-01-29",
-    "dte": 41,
-    "delta": 0.24,
-    "mid": 3.72,
-    "roc": 16.2,
+    "exp": "2027-01-22",
+    "dte": 33,
+    "delta": 0.21,
+    "mid": 2.84,
+    "roc": 15.4,
     "capital": 20426
    },
    "callFails": [
@@ -390,10 +390,10 @@ window.SCANNER_DATA = {
    "put": {
     "strike": 230.0,
     "exp": "2027-01-22",
-    "dte": 34,
+    "dte": 33,
     "delta": -0.25,
     "mid": 7.85,
-    "roc": 36.6,
+    "roc": 37.8,
     "capital": 23000
    },
    "putFails": [
@@ -404,10 +404,10 @@ window.SCANNER_DATA = {
    "call": {
     "strike": 300.0,
     "exp": "2027-01-29",
-    "dte": 41,
+    "dte": 40,
     "delta": 0.23,
     "mid": 5.88,
-    "roc": 20.5,
+    "roc": 21.0,
     "capital": 25514
    },
    "callFails": [
@@ -434,10 +434,10 @@ window.SCANNER_DATA = {
    "put": {
     "strike": 75.0,
     "exp": "2027-01-29",
-    "dte": 41,
+    "dte": 40,
     "delta": -0.17,
     "mid": 2.8,
-    "roc": 33.3,
+    "roc": 34.1,
     "capital": 7500
    },
    "putFails": [
@@ -448,10 +448,10 @@ window.SCANNER_DATA = {
    "call": {
     "strike": 120.0,
     "exp": "2027-01-22",
-    "dte": 34,
-    "delta": 0.17,
+    "dte": 33,
+    "delta": 0.16,
     "mid": 1.67,
-    "roc": 19.1,
+    "roc": 19.7,
     "capital": 9367
    },
    "callFails": [
@@ -478,10 +478,10 @@ window.SCANNER_DATA = {
    "put": {
     "strike": 45.0,
     "exp": "2027-01-22",
-    "dte": 34,
+    "dte": 33,
     "delta": -0.16,
     "mid": 1.95,
-    "roc": 46.5,
+    "roc": 47.9,
     "capital": 4500
    },
    "putFails": [
@@ -491,10 +491,10 @@ window.SCANNER_DATA = {
    "call": {
     "strike": 85.0,
     "exp": "2027-01-29",
-    "dte": 41,
+    "dte": 40,
     "delta": 0.16,
     "mid": 1.39,
-    "roc": 20.9,
+    "roc": 21.4,
     "capital": 5915
    },
    "callFails": [
@@ -551,10 +551,10 @@ window.SCANNER_DATA = {
    "put": {
     "strike": 62.0,
     "exp": "2027-01-22",
-    "dte": 34,
-    "delta": -0.17,
+    "dte": 33,
+    "delta": -0.16,
     "mid": 1.43,
-    "roc": 24.7,
+    "roc": 25.4,
     "capital": 6200
    },
    "putFails": [
@@ -565,10 +565,10 @@ window.SCANNER_DATA = {
    "call": {
     "strike": 90.0,
     "exp": "2027-01-22",
-    "dte": 34,
+    "dte": 33,
     "delta": 0.16,
     "mid": 1.05,
-    "roc": 15.4,
+    "roc": 15.9,
     "capital": 7314
    },
    "callFails": [
@@ -584,10 +584,10 @@ window.SCANNER_DATA = {
    "strategy": "Covered Call",
    "strike": 480.0,
    "exp": "2027-01-22",
-   "dte": 34,
-   "delta": 0.3,
+   "dte": 33,
+   "delta": 0.29,
    "mid": 6.7,
-   "roc": 15.9,
+   "roc": 16.4,
    "capital": 45215,
    "ivr": 60.1,
    "rsi": 43.2,

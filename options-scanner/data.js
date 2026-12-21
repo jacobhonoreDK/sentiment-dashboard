@@ -1,5 +1,5 @@
 window.SCANNER_DATA = {
- "generatedAt": "2026-12-20T06:22:01Z",
+ "generatedAt": "2026-12-21T02:07:48Z",
  "rules": {
   "dte_min": 30,
   "dte_max": 45,
@@ -146,7 +146,7 @@ window.SCANNER_DATA = {
     "strike": 480.0,
     "exp": "2027-01-22",
     "dte": 33,
-    "delta": 0.29,
+    "delta": 0.3,
     "mid": 6.7,
     "roc": 16.4,
     "capital": 45215
@@ -186,7 +186,7 @@ window.SCANNER_DATA = {
     "strike": 770.0,
     "exp": "2027-01-22",
     "dte": 33,
-    "delta": 0.26,
+    "delta": 0.27,
     "mid": 10.97,
     "roc": 17.0,
     "capital": 71246
@@ -272,7 +272,7 @@ window.SCANNER_DATA = {
     "strike": 280.0,
     "exp": "2027-01-22",
     "dte": 33,
-    "delta": 0.29,
+    "delta": 0.3,
     "mid": 3.9,
     "roc": 16.3,
     "capital": 26438
@@ -316,7 +316,7 @@ window.SCANNER_DATA = {
     "strike": 435.0,
     "exp": "2027-01-22",
     "dte": 33,
-    "delta": 0.22,
+    "delta": 0.23,
     "mid": 5.35,
     "roc": 15.0,
     "capital": 39333
@@ -347,7 +347,7 @@ window.SCANNER_DATA = {
     "strike": 175.0,
     "exp": "2027-01-29",
     "dte": 40,
-    "delta": -0.15,
+    "delta": -0.16,
     "mid": 3.27,
     "roc": 17.1,
     "capital": 17500
@@ -361,7 +361,7 @@ window.SCANNER_DATA = {
     "strike": 230.0,
     "exp": "2027-01-22",
     "dte": 33,
-    "delta": 0.21,
+    "delta": 0.22,
     "mid": 2.84,
     "roc": 15.4,
     "capital": 20426
@@ -449,7 +449,7 @@ window.SCANNER_DATA = {
     "strike": 120.0,
     "exp": "2027-01-22",
     "dte": 33,
-    "delta": 0.16,
+    "delta": 0.17,
     "mid": 1.67,
     "roc": 19.7,
     "capital": 9367
@@ -552,7 +552,7 @@ window.SCANNER_DATA = {
     "strike": 62.0,
     "exp": "2027-01-22",
     "dte": 33,
-    "delta": -0.16,
+    "delta": -0.17,
     "mid": 1.43,
     "roc": 25.4,
     "capital": 6200
@@ -585,7 +585,7 @@ window.SCANNER_DATA = {
    "strike": 480.0,
    "exp": "2027-01-22",
    "dte": 33,
-   "delta": 0.29,
+   "delta": 0.3,
    "mid": 6.7,
    "roc": 16.4,
    "capital": 45215,

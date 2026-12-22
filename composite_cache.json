@@ -933,5 +933,10 @@
     "fast": 51.1,
     "full": 51.1,
     "regime": "risk_off"
+  },
+  "2026-12-22": {
+    "fast": 50.1,
+    "full": 50.0,
+    "regime": "risk_off"
   }
 }

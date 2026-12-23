@@ -1,5 +1,5 @@
 window.SCANNER_DATA = {
- "generatedAt": "2026-12-23T17:19:54Z",
+ "generatedAt": "2026-12-23T22:58:20Z",
  "rules": {
   "dte_min": 30,
   "dte_max": 45,
@@ -31,10 +31,10 @@ window.SCANNER_DATA = {
  "screen": [
   {
    "ticker": "NVDA",
-   "price": 135.89,
-   "sma50": 170.57,
-   "sma200": 198.51,
-   "rsi": 43.0,
+   "price": 140.81,
+   "sma50": 170.67,
+   "sma200": 198.54,
+   "rsi": 45.8,
    "adx": 37.5,
    "bar": "2026-12-23",
    "peg": 0.16,
@@ -45,26 +45,26 @@ window.SCANNER_DATA = {
    "ivr": 48.9,
    "ivrSource": "optionsanalysissuite.com, as of 2026-12-22",
    "put": {
-    "strike": 120.0,
+    "strike": 125.0,
     "exp": "2027-01-22",
     "dte": 30,
     "delta": -0.17,
-    "mid": 2.01,
+    "mid": 2.09,
     "roc": 20.4,
-    "capital": 12000
+    "capital": 12500
    },
    "putFails": [
     "below 200-day SMA",
-    "RSI 43.0 too high for a put"
+    "RSI 45.8 too high for a put"
    ],
    "call": {
-    "strike": 155.0,
+    "strike": 160.0,
     "exp": "2027-01-22",
     "dte": 30,
-    "delta": 0.19,
-    "mid": 1.71,
-    "roc": 15.3,
-    "capital": 13589
+    "delta": 0.2,
+    "mid": 1.87,
+    "roc": 16.2,
+    "capital": 14081
    },
    "callFails": [
     "below 200-day SMA"
@@ -73,10 +73,10 @@ window.SCANNER_DATA = {
   },
   {
    "ticker": "AMD",
-   "price": 473.88,
-   "sma50": 489.56,
-   "sma200": 455.27,
-   "rsi": 51.0,
+   "price": 487.62,
+   "sma50": 489.84,
+   "sma200": 455.33,
+   "rsi": 53.2,
    "adx": 16.8,
    "bar": "2026-12-23",
    "peg": 14.26,
@@ -88,26 +88,26 @@ window.SCANNER_DATA = {
    "ivrSource": "optionsanalysissuite.com, as of 2026-12-22",
    "put": {
     "strike": 410.0,
-    "exp": "2027-01-22",
-    "dte": 30,
-    "delta": -0.16,
-    "mid": 8.03,
-    "roc": 23.8,
+    "exp": "2027-01-29",
+    "dte": 37,
+    "delta": -0.15,
+    "mid": 8.72,
+    "roc": 21.0,
     "capital": 41000
    },
    "putFails": [
     "ADX 16.8 not above 25",
     "PEG 14.26 outside 0 to 2.5",
-    "RSI 51.0 too high for a put"
+    "RSI 53.2 too high for a put"
    ],
    "call": {
-    "strike": 560.0,
+    "strike": 575.0,
     "exp": "2027-01-22",
     "dte": 30,
     "delta": 0.17,
-    "mid": 6.22,
-    "roc": 16.0,
-    "capital": 47388
+    "mid": 6.55,
+    "roc": 16.3,
+    "capital": 48762
    },
    "callFails": [
     "ADX 16.8 not above 25",
@@ -117,10 +117,10 @@ window.SCANNER_DATA = {
   },
   {
    "ticker": "MSFT",
-   "price": 457.36,
-   "sma50": 498.63,
-   "sma200": 449.88,
-   "rsi": 45.5,
+   "price": 460.21,
+   "sma50": 498.69,
+   "sma200": 449.9,
+   "rsi": 46.6,
    "adx": 26.2,
    "bar": "2026-12-23",
    "peg": 1.45,
@@ -131,37 +131,37 @@ window.SCANNER_DATA = {
    "ivr": 44.2,
    "ivrSource": "optionsanalysissuite.com, as of 2026-12-22",
    "put": {
-    "strike": 435.0,
+    "strike": 440.0,
     "exp": "2027-01-22",
     "dte": 30,
-    "delta": -0.24,
-    "mid": 5.97,
-    "roc": 16.7,
-    "capital": 43500
+    "delta": -0.26,
+    "mid": 6.42,
+    "roc": 17.8,
+    "capital": 44000
    },
    "putFails": [
-    "RSI 45.5 too high for a put"
+    "RSI 46.6 too high for a put"
    ],
    "call": {
     "strike": 485.0,
     "exp": "2027-01-22",
     "dte": 30,
-    "delta": 0.26,
-    "mid": 5.25,
-    "roc": 14.0,
-    "capital": 45736
+    "delta": 0.28,
+    "mid": 5.55,
+    "roc": 14.7,
+    "capital": 46021
    },
    "callFails": [
-    "best ROC 14.0% below 15%"
+    "best ROC 14.7% below 15%"
    ],
    "result": "Fail"
   },
   {
    "ticker": "META",
-   "price": 729.21,
-   "sma50": 649.5,
-   "sma200": 628.86,
-   "rsi": 67.7,
+   "price": 730.22,
+   "sma50": 649.52,
+   "sma200": 628.87,
+   "rsi": 67.8,
    "adx": 21.8,
    "bar": "2026-12-23",
    "peg": 1.54,
@@ -175,23 +175,23 @@ window.SCANNER_DATA = {
     "strike": 675.0,
     "exp": "2027-01-22",
     "dte": 30,
-    "delta": -0.2,
-    "mid": 8.95,
-    "roc": 16.1,
+    "delta": -0.19,
+    "mid": 8.43,
+    "roc": 15.2,
     "capital": 67500
    },
    "putFails": [
     "ADX 21.8 not above 25",
-    "RSI 67.7 too high for a put"
+    "RSI 67.8 too high for a put"
    ],
    "call": {
     "strike": 780.0,
     "exp": "2027-01-22",
     "dte": 30,
-    "delta": 0.26,
-    "mid": 9.2,
-    "roc": 15.3,
-    "capital": 72921
+    "delta": 0.27,
+    "mid": 9.95,
+    "roc": 16.6,
+    "capital": 73022
    },
    "callFails": [
     "ADX 21.8 not above 25"
@@ -200,10 +200,10 @@ window.SCANNER_DATA = {
   },
   {
    "ticker": "GOOGL",
-   "price": 288.02,
-   "sma50": 294.97,
+   "price": 289.42,
+   "sma50": 295.0,
    "sma200": 334.06,
-   "rsi": 52.7,
+   "rsi": 53.7,
    "adx": 16.2,
    "bar": "2026-12-23",
    "peg": 0.51,
@@ -214,41 +214,42 @@ window.SCANNER_DATA = {
    "ivr": 40.5,
    "ivrSource": "optionsanalysissuite.com, as of 2026-12-22",
    "put": {
-    "strike": 270.0,
+    "strike": 275.0,
     "exp": "2027-01-22",
     "dte": 30,
-    "delta": -0.21,
-    "mid": 3.4,
-    "roc": 15.3,
-    "capital": 27000
+    "delta": -0.26,
+    "mid": 4.35,
+    "roc": 19.2,
+    "capital": 27500
    },
    "putFails": [
     "below 200-day SMA",
     "ADX 16.2 not above 25",
-    "RSI 52.7 too high for a put"
+    "RSI 53.7 too high for a put"
    ],
    "call": {
-    "strike": 305.0,
-    "exp": "2027-01-22",
-    "dte": 30,
+    "strike": 310.0,
+    "exp": "2027-01-29",
+    "dte": 37,
     "delta": 0.28,
-    "mid": 3.95,
-    "roc": 16.7,
-    "capital": 28802
+    "mid": 4.33,
+    "roc": 14.7,
+    "capital": 28942
    },
    "callFails": [
     "below 200-day SMA",
-    "ADX 16.2 not above 25"
+    "ADX 16.2 not above 25",
+    "best ROC 14.7% below 15%"
    ],
    "result": "Fail"
   },
   {
    "ticker": "AMZN",
-   "price": 271.25,
-   "sma50": 256.97,
-   "sma200": 250.28,
-   "rsi": 61.8,
-   "adx": 10.0,
+   "price": 273.24,
+   "sma50": 257.01,
+   "sma200": 250.29,
+   "rsi": 63.0,
+   "adx": 10.1,
    "bar": "2026-12-23",
    "peg": 0.59,
    "earnings": [
@@ -258,41 +259,41 @@ window.SCANNER_DATA = {
    "ivr": 20.0,
    "ivrSource": "optionsanalysissuite.com, as of 2026-12-22",
    "put": {
-    "strike": 255.0,
-    "exp": "2027-01-29",
-    "dte": 37,
-    "delta": -0.23,
-    "mid": 3.9,
-    "roc": 15.1,
-    "capital": 25500
-   },
-   "putFails": [
-    "ADX 10.0 not above 25",
-    "IV rank 20.0 not above 30",
-    "RSI 61.8 too high for a put"
-   ],
-   "call": {
-    "strike": 285.0,
+    "strike": 260.0,
     "exp": "2027-01-22",
     "dte": 30,
+    "delta": -0.24,
+    "mid": 3.42,
+    "roc": 16.0,
+    "capital": 26000
+   },
+   "putFails": [
+    "ADX 10.1 not above 25",
+    "IV rank 20.0 not above 30",
+    "RSI 63.0 too high for a put"
+   ],
+   "call": {
+    "strike": 290.0,
+    "exp": "2027-01-29",
+    "dte": 37,
     "delta": 0.28,
-    "mid": 3.22,
-    "roc": 14.5,
-    "capital": 27125
+    "mid": 3.73,
+    "roc": 13.4,
+    "capital": 27324
    },
    "callFails": [
-    "ADX 10.0 not above 25",
+    "ADX 10.1 not above 25",
     "IV rank 20.0 not above 30",
-    "best ROC 14.5% below 15%"
+    "best ROC 13.4% below 15%"
    ],
    "result": "Fail"
   },
   {
    "ticker": "TSLA",
-   "price": 391.26,
-   "sma50": 382.05,
-   "sma200": 379.01,
-   "rsi": 54.5,
+   "price": 394.02,
+   "sma50": 382.1,
+   "sma200": 379.02,
+   "rsi": 55.5,
    "adx": 13.1,
    "bar": "2026-12-23",
    "peg": 38.59,
@@ -303,28 +304,28 @@ window.SCANNER_DATA = {
    "ivr": 12.7,
    "ivrSource": "optionsanalysissuite.com, as of 2026-12-22",
    "put": {
-    "strike": 355.0,
+    "strike": 360.0,
     "exp": "2027-01-22",
     "dte": 30,
     "delta": -0.18,
-    "mid": 4.92,
-    "roc": 16.9,
-    "capital": 35500
+    "mid": 4.9,
+    "roc": 16.6,
+    "capital": 36000
    },
    "putFails": [
     "ADX 13.1 not above 25",
     "PEG 38.59 outside 0 to 2.5",
     "IV rank 12.7 not above 30",
-    "RSI 54.5 too high for a put"
+    "RSI 55.5 too high for a put"
    ],
    "call": {
     "strike": 425.0,
     "exp": "2027-01-22",
     "dte": 30,
-    "delta": 0.25,
-    "mid": 5.65,
-    "roc": 17.6,
-    "capital": 39126
+    "delta": 0.26,
+    "mid": 5.8,
+    "roc": 17.9,
+    "capital": 39402
    },
    "callFails": [
     "ADX 13.1 not above 25",
@@ -335,10 +336,10 @@ window.SCANNER_DATA = {
   },
   {
    "ticker": "PLTR",
-   "price": 207.24,
-   "sma50": 180.48,
+   "price": 207.83,
+   "sma50": 180.49,
    "sma200": 158.36,
-   "rsi": 68.9,
+   "rsi": 69.2,
    "adx": 19.6,
    "bar": "2026-12-23",
    "peg": 1.4,
@@ -353,23 +354,23 @@ window.SCANNER_DATA = {
     "exp": "2027-01-22",
     "dte": 30,
     "delta": -0.16,
-    "mid": 2.56,
-    "roc": 16.8,
+    "mid": 2.5,
+    "roc": 16.5,
     "capital": 18500
    },
    "putFails": [
     "ADX 19.6 not above 25",
     "IV rank 16.6 not above 30",
-    "RSI 68.9 too high for a put"
+    "RSI 69.2 too high for a put"
    ],
    "call": {
     "strike": 230.0,
-    "exp": "2027-01-22",
-    "dte": 30,
-    "delta": 0.21,
-    "mid": 2.65,
-    "roc": 15.6,
-    "capital": 20724
+    "exp": "2027-01-29",
+    "dte": 37,
+    "delta": 0.25,
+    "mid": 3.55,
+    "roc": 16.9,
+    "capital": 20783
    },
    "callFails": [
     "ADX 19.6 not above 25",
@@ -379,10 +380,10 @@ window.SCANNER_DATA = {
   },
   {
    "ticker": "CRWD",
-   "price": 256.28,
-   "sma50": 238.91,
+   "price": 257.07,
+   "sma50": 238.93,
    "sma200": 190.74,
-   "rsi": 57.7,
+   "rsi": 58.0,
    "adx": 12.6,
    "bar": "2026-12-23",
    "peg": null,
@@ -397,23 +398,23 @@ window.SCANNER_DATA = {
     "exp": "2027-01-29",
     "dte": 37,
     "delta": -0.16,
-    "mid": 4.35,
-    "roc": 19.5,
+    "mid": 4.22,
+    "roc": 18.9,
     "capital": 22000
    },
    "putFails": [
     "ADX 12.6 not above 25",
     "PEG unavailable",
-    "RSI 57.7 too high for a put"
+    "RSI 58.0 too high for a put"
    ],
    "call": {
-    "strike": 300.0,
+    "strike": 295.0,
     "exp": "2027-01-22",
     "dte": 30,
-    "delta": 0.17,
-    "mid": 3.17,
-    "roc": 15.0,
-    "capital": 25628
+    "delta": 0.2,
+    "mid": 3.83,
+    "roc": 18.1,
+    "capital": 25707
    },
    "callFails": [
     "ADX 12.6 not above 25",
@@ -423,10 +424,10 @@ window.SCANNER_DATA = {
   },
   {
    "ticker": "COIN",
-   "price": 96.94,
-   "sma50": 127.22,
+   "price": 98.23,
+   "sma50": 127.24,
    "sma200": 164.57,
-   "rsi": 41.5,
+   "rsi": 42.7,
    "adx": 41.4,
    "bar": "2026-12-23",
    "peg": null,
@@ -440,24 +441,24 @@ window.SCANNER_DATA = {
     "strike": 80.0,
     "exp": "2027-01-29",
     "dte": 37,
-    "delta": -0.16,
-    "mid": 2.29,
-    "roc": 28.3,
+    "delta": -0.15,
+    "mid": 2.14,
+    "roc": 26.4,
     "capital": 8000
    },
    "putFails": [
     "below 200-day SMA",
     "PEG unavailable",
-    "RSI 41.5 too high for a put"
+    "RSI 42.7 too high for a put"
    ],
    "call": {
     "strike": 125.0,
     "exp": "2027-01-29",
     "dte": 37,
-    "delta": 0.15,
-    "mid": 1.56,
-    "roc": 15.9,
-    "capital": 9694
+    "delta": 0.16,
+    "mid": 1.63,
+    "roc": 16.4,
+    "capital": 9823
    },
    "callFails": [
     "below 200-day SMA",
@@ -467,11 +468,11 @@ window.SCANNER_DATA = {
   },
   {
    "ticker": "MSTR",
-   "price": 59.88,
-   "sma50": 103.18,
+   "price": 61.41,
+   "sma50": 103.21,
    "sma200": 125.05,
-   "rsi": 33.1,
-   "adx": 47.8,
+   "rsi": 35.0,
+   "adx": 47.7,
    "bar": "2026-12-23",
    "peg": null,
    "earnings": [
@@ -484,9 +485,9 @@ window.SCANNER_DATA = {
     "strike": 50.0,
     "exp": "2027-01-22",
     "dte": 30,
-    "delta": -0.2,
-    "mid": 2.09,
-    "roc": 50.9,
+    "delta": -0.18,
+    "mid": 1.85,
+    "roc": 45.1,
     "capital": 5000
    },
    "putFails": [
@@ -494,13 +495,13 @@ window.SCANNER_DATA = {
     "PEG unavailable"
    ],
    "call": {
-    "strike": 80.0,
-    "exp": "2027-01-22",
-    "dte": 30,
+    "strike": 85.0,
+    "exp": "2027-01-29",
+    "dte": 37,
     "delta": 0.16,
-    "mid": 1.17,
-    "roc": 23.7,
-    "capital": 5988
+    "mid": 1.31,
+    "roc": 21.0,
+    "capital": 6141
    },
    "callFails": [
     "below 200-day SMA",
@@ -510,10 +511,10 @@ window.SCANNER_DATA = {
   },
   {
    "ticker": "MARA",
-   "price": 4.48,
-   "sma50": 6.25,
-   "sma200": 10.23,
-   "rsi": 38.9,
+   "price": 4.77,
+   "sma50": 6.26,
+   "sma200": 10.24,
+   "rsi": 42.2,
    "adx": 26.2,
    "bar": "2026-12-23",
    "peg": null,
@@ -525,26 +526,26 @@ window.SCANNER_DATA = {
    "ivrSource": "optionsanalysissuite.com, as of 2026-12-22",
    "put": {
     "strike": 4.0,
-    "exp": "2027-01-22",
-    "dte": 30,
-    "delta": -0.28,
+    "exp": "2027-01-29",
+    "dte": 37,
+    "delta": -0.23,
     "mid": 0.25,
-    "roc": 76.0,
+    "roc": 61.7,
     "capital": 400
    },
    "putFails": [
     "below 200-day SMA",
     "PEG unavailable",
-    "RSI 38.9 too high for a put"
+    "RSI 42.2 too high for a put"
    ],
    "call": {
     "strike": 6.0,
-    "exp": "2027-01-22",
-    "dte": 30,
-    "delta": 0.2,
-    "mid": 0.14,
-    "roc": 36.7,
-    "capital": 448
+    "exp": "2027-01-29",
+    "dte": 37,
+    "delta": 0.3,
+    "mid": 0.25,
+    "roc": 51.7,
+    "capital": 477
    },
    "callFails": [
     "below 200-day SMA",
@@ -554,10 +555,10 @@ window.SCANNER_DATA = {
   },
   {
    "ticker": "HOOD",
-   "price": 75.22,
-   "sma50": 79.84,
-   "sma200": 90.13,
-   "rsi": 53.0,
+   "price": 75.76,
+   "sma50": 79.85,
+   "sma200": 90.14,
+   "rsi": 53.8,
    "adx": 21.2,
    "bar": "2026-12-23",
    "peg": 0.4,
@@ -572,24 +573,24 @@ window.SCANNER_DATA = {
     "exp": "2027-01-22",
     "dte": 30,
     "delta": -0.16,
-    "mid": 1.25,
-    "roc": 23.5,
+    "mid": 1.23,
+    "roc": 22.9,
     "capital": 6500
    },
    "putFails": [
     "below 200-day SMA",
     "ADX 21.2 not above 25",
     "IV rank 27.7 not above 30",
-    "RSI 53.0 too high for a put"
+    "RSI 53.8 too high for a put"
    ],
    "call": {
     "strike": 90.0,
-    "exp": "2027-01-22",
-    "dte": 30,
-    "delta": 0.16,
-    "mid": 0.93,
-    "roc": 15.0,
-    "capital": 7522
+    "exp": "2027-01-29",
+    "dte": 37,
+    "delta": 0.2,
+    "mid": 1.41,
+    "roc": 18.4,
+    "capital": 7576
    },
    "callFails": [
     "below 200-day SMA",

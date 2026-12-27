@@ -1,5 +1,5 @@
 window.SCANNER_DATA = {
- "generatedAt": "2026-12-27T08:51:19Z",
+ "generatedAt": "2026-12-27T16:12:17Z",
  "rules": {
   "dte_min": 30,
   "dte_max": 45,
@@ -49,8 +49,8 @@ window.SCANNER_DATA = {
     "exp": "2027-01-29",
     "dte": 33,
     "delta": -0.18,
-    "mid": 2.4,
-    "roc": 21.2,
+    "mid": 2.37,
+    "roc": 21.0,
     "capital": 12500
    },
    "putFails": [
@@ -91,8 +91,8 @@ window.SCANNER_DATA = {
     "exp": "2027-01-29",
     "dte": 33,
     "delta": -0.16,
-    "mid": 8.62,
-    "roc": 23.3,
+    "mid": 9.05,
+    "roc": 24.4,
     "capital": 41000
    },
    "putFails": [
@@ -132,16 +132,30 @@ window.SCANNER_DATA = {
    "chainSource": "Yahoo",
    "ivr": 38.9,
    "ivrSource": "optionsanalysissuite.com, as of 2026-12-24",
-   "put": null,
+   "put": {
+    "strike": 425.0,
+    "exp": "2027-02-05",
+    "dte": 40,
+    "delta": -0.21,
+    "mid": 7.8,
+    "roc": 16.7,
+    "capital": 42500
+   },
    "putFails": [
     "ADX 23.1 not above 25",
-    "RSI 49.7 too high for a put",
-    "no liquid contract in the delta and DTE window"
+    "RSI 49.7 too high for a put"
    ],
-   "call": null,
+   "call": {
+    "strike": 505.0,
+    "exp": "2027-02-05",
+    "dte": 40,
+    "delta": 0.29,
+    "mid": 8.65,
+    "roc": 16.9,
+    "capital": 46663
+   },
    "callFails": [
-    "ADX 23.1 not above 25",
-    "no liquid contract in the delta and DTE window"
+    "ADX 23.1 not above 25"
    ],
    "result": "Fail"
   },
@@ -160,12 +174,19 @@ window.SCANNER_DATA = {
    "chainSource": "Yahoo",
    "ivr": 29.4,
    "ivrSource": "optionsanalysissuite.com, as of 2026-12-24",
-   "put": null,
+   "put": {
+    "strike": 660.0,
+    "exp": "2027-02-05",
+    "dte": 40,
+    "delta": -0.19,
+    "mid": 12.78,
+    "roc": 17.7,
+    "capital": 66000
+   },
    "putFails": [
     "ADX 24.5 not above 25",
     "IV rank 29.4 not above 30",
-    "RSI 68.6 too high for a put",
-    "no liquid contract in the delta and DTE window"
+    "RSI 68.6 too high for a put"
    ],
    "call": null,
    "callFails": [
@@ -195,8 +216,8 @@ window.SCANNER_DATA = {
     "exp": "2027-01-29",
     "dte": 33,
     "delta": -0.23,
-    "mid": 4.35,
-    "roc": 17.5,
+    "mid": 4.3,
+    "roc": 17.3,
     "capital": 27500
    },
    "putFails": [
@@ -280,20 +301,34 @@ window.SCANNER_DATA = {
    "chainSource": "Yahoo",
    "ivr": 0.0,
    "ivrSource": "optionsanalysissuite.com, as of 2026-12-24",
-   "put": null,
+   "put": {
+    "strike": 345.0,
+    "exp": "2027-02-05",
+    "dte": 40,
+    "delta": -0.17,
+    "mid": 6.1,
+    "roc": 16.1,
+    "capital": 34500
+   },
    "putFails": [
     "ADX 12.3 not above 25",
     "PEG 38.79 outside 0 to 2.5",
     "IV rank 0.0 not above 30",
-    "RSI 55.3 too high for a put",
-    "no liquid contract in the delta and DTE window"
+    "RSI 55.3 too high for a put"
    ],
-   "call": null,
+   "call": {
+    "strike": 445.0,
+    "exp": "2027-02-05",
+    "dte": 40,
+    "delta": 0.23,
+    "mid": 6.5,
+    "roc": 15.1,
+    "capital": 39352
+   },
    "callFails": [
     "ADX 12.3 not above 25",
     "PEG 38.79 outside 0 to 2.5",
-    "IV rank 0.0 not above 30",
-    "no liquid contract in the delta and DTE window"
+    "IV rank 0.0 not above 30"
    ],
    "result": "Fail"
   },
@@ -361,8 +396,8 @@ window.SCANNER_DATA = {
     "exp": "2027-01-29",
     "dte": 33,
     "delta": -0.17,
-    "mid": 4.38,
-    "roc": 21.5,
+    "mid": 4.4,
+    "roc": 21.6,
     "capital": 22500
    },
    "putFails": [
@@ -375,8 +410,8 @@ window.SCANNER_DATA = {
     "exp": "2027-01-29",
     "dte": 33,
     "delta": 0.18,
-    "mid": 3.67,
-    "roc": 15.7,
+    "mid": 3.7,
+    "roc": 15.8,
     "capital": 25964
    },
    "callFails": [
@@ -404,9 +439,9 @@ window.SCANNER_DATA = {
     "strike": 85.0,
     "exp": "2027-01-29",
     "dte": 33,
-    "delta": -0.18,
-    "mid": 2.59,
-    "roc": 33.8,
+    "delta": -0.17,
+    "mid": 2.52,
+    "roc": 32.8,
     "capital": 8500
    },
    "putFails": [
@@ -449,8 +484,8 @@ window.SCANNER_DATA = {
     "exp": "2027-01-29",
     "dte": 33,
     "delta": -0.21,
-    "mid": 2.69,
-    "roc": 54.1,
+    "mid": 2.67,
+    "roc": 53.8,
     "capital": 5500
    },
    "putFails": [
@@ -463,8 +498,8 @@ window.SCANNER_DATA = {
     "exp": "2027-01-29",
     "dte": 33,
     "delta": 0.17,
-    "mid": 1.52,
-    "roc": 25.4,
+    "mid": 1.51,
+    "roc": 25.3,
     "capital": 6590
    },
    "callFails": [
@@ -554,8 +589,8 @@ window.SCANNER_DATA = {
     "exp": "2027-01-29",
     "dte": 33,
     "delta": 0.21,
-    "mid": 1.46,
-    "roc": 21.1,
+    "mid": 1.53,
+    "roc": 22.1,
     "capital": 7664
    },
    "callFails": [

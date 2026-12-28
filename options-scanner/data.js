@@ -1,5 +1,5 @@
 window.SCANNER_DATA = {
- "generatedAt": "2026-12-27T16:12:17Z",
+ "generatedAt": "2026-12-28T01:07:27Z",
  "rules": {
   "dte_min": 30,
   "dte_max": 45,
@@ -87,13 +87,13 @@ window.SCANNER_DATA = {
    "ivr": 25.8,
    "ivrSource": "optionsanalysissuite.com, as of 2026-12-24",
    "put": {
-    "strike": 410.0,
+    "strike": 405.0,
     "exp": "2027-01-29",
     "dte": 33,
-    "delta": -0.16,
-    "mid": 9.05,
-    "roc": 24.4,
-    "capital": 41000
+    "delta": -0.15,
+    "mid": 7.97,
+    "roc": 21.8,
+    "capital": 40500
    },
    "putFails": [
     "ADX 15.7 not above 25",
@@ -105,7 +105,7 @@ window.SCANNER_DATA = {
     "strike": 580.0,
     "exp": "2027-01-29",
     "dte": 33,
-    "delta": 0.16,
+    "delta": 0.17,
     "mid": 6.6,
     "roc": 15.2,
     "capital": 48110
@@ -178,7 +178,7 @@ window.SCANNER_DATA = {
     "strike": 660.0,
     "exp": "2027-02-05",
     "dte": 40,
-    "delta": -0.19,
+    "delta": -0.2,
     "mid": 12.78,
     "roc": 17.7,
     "capital": 66000
@@ -215,7 +215,7 @@ window.SCANNER_DATA = {
     "strike": 275.0,
     "exp": "2027-01-29",
     "dte": 33,
-    "delta": -0.23,
+    "delta": -0.24,
     "mid": 4.3,
     "roc": 17.3,
     "capital": 27500
@@ -351,7 +351,7 @@ window.SCANNER_DATA = {
     "strike": 185.0,
     "exp": "2027-01-29",
     "dte": 33,
-    "delta": -0.17,
+    "delta": -0.18,
     "mid": 3.07,
     "roc": 18.4,
     "capital": 18500
@@ -439,7 +439,7 @@ window.SCANNER_DATA = {
     "strike": 85.0,
     "exp": "2027-01-29",
     "dte": 33,
-    "delta": -0.17,
+    "delta": -0.18,
     "mid": 2.52,
     "roc": 32.8,
     "capital": 8500
@@ -453,7 +453,7 @@ window.SCANNER_DATA = {
     "strike": 130.0,
     "exp": "2027-01-29",
     "dte": 33,
-    "delta": 0.16,
+    "delta": 0.17,
     "mid": 1.77,
     "roc": 19.3,
     "capital": 10172
@@ -573,7 +573,7 @@ window.SCANNER_DATA = {
     "strike": 65.0,
     "exp": "2027-01-29",
     "dte": 33,
-    "delta": -0.15,
+    "delta": -0.16,
     "mid": 1.32,
     "roc": 22.5,
     "capital": 6500
@@ -588,7 +588,7 @@ window.SCANNER_DATA = {
     "strike": 90.0,
     "exp": "2027-01-29",
     "dte": 33,
-    "delta": 0.21,
+    "delta": 0.22,
     "mid": 1.53,
     "roc": 22.1,
     "capital": 7664

@@ -1,5 +1,5 @@
 window.SCANNER_DATA = {
- "generatedAt": "2026-12-28T08:08:20Z",
+ "generatedAt": "2026-12-28T13:51:59Z",
  "rules": {
   "dte_min": 30,
   "dte_max": 45,
@@ -44,16 +44,30 @@ window.SCANNER_DATA = {
    "chainSource": "Yahoo",
    "ivr": 40.6,
    "ivrSource": "optionsanalysissuite.com, as of 2026-12-24",
-   "put": null,
+   "put": {
+    "strike": 125.0,
+    "exp": "2027-01-29",
+    "dte": 32,
+    "delta": -0.19,
+    "mid": 2.9,
+    "roc": 26.5,
+    "capital": 12500
+   },
    "putFails": [
     "below 200-day SMA",
-    "RSI 47.4 too high for a put",
-    "no liquid contract in the delta and DTE window"
+    "RSI 47.4 too high for a put"
    ],
-   "call": null,
+   "call": {
+    "strike": 160.0,
+    "exp": "2027-01-29",
+    "dte": 32,
+    "delta": 0.21,
+    "mid": 1.94,
+    "roc": 15.6,
+    "capital": 14183
+   },
    "callFails": [
-    "below 200-day SMA",
-    "no liquid contract in the delta and DTE window"
+    "below 200-day SMA"
    ],
    "result": "Fail"
   },
@@ -72,13 +86,20 @@ window.SCANNER_DATA = {
    "chainSource": "Yahoo",
    "ivr": 25.8,
    "ivrSource": "optionsanalysissuite.com, as of 2026-12-24",
-   "put": null,
+   "put": {
+    "strike": 440.0,
+    "exp": "2027-01-29",
+    "dte": 32,
+    "delta": -0.29,
+    "mid": 20.02,
+    "roc": 51.9,
+    "capital": 44000
+   },
    "putFails": [
     "ADX 15.7 not above 25",
     "PEG 13.59 outside 0 to 2.5",
     "IV rank 25.8 not above 30",
-    "RSI 52.0 too high for a put",
-    "no liquid contract in the delta and DTE window"
+    "RSI 52.0 too high for a put"
    ],
    "call": null,
    "callFails": [
@@ -104,11 +125,18 @@ window.SCANNER_DATA = {
    "chainSource": "Yahoo",
    "ivr": 38.9,
    "ivrSource": "optionsanalysissuite.com, as of 2026-12-24",
-   "put": null,
+   "put": {
+    "strike": 435.0,
+    "exp": "2027-02-05",
+    "dte": 39,
+    "delta": -0.27,
+    "mid": 10.95,
+    "roc": 23.6,
+    "capital": 43500
+   },
    "putFails": [
     "ADX 23.1 not above 25",
-    "RSI 49.7 too high for a put",
-    "no liquid contract in the delta and DTE window"
+    "RSI 49.7 too high for a put"
    ],
    "call": null,
    "callFails": [
@@ -256,12 +284,19 @@ window.SCANNER_DATA = {
    "chainSource": "Yahoo",
    "ivr": 2.9,
    "ivrSource": "optionsanalysissuite.com, as of 2026-12-24",
-   "put": null,
+   "put": {
+    "strike": 185.0,
+    "exp": "2027-01-29",
+    "dte": 32,
+    "delta": -0.19,
+    "mid": 3.92,
+    "roc": 24.2,
+    "capital": 18500
+   },
    "putFails": [
     "ADX 22.0 not above 25",
     "IV rank 2.9 not above 30",
-    "RSI 68.7 too high for a put",
-    "no liquid contract in the delta and DTE window"
+    "RSI 68.7 too high for a put"
    ],
    "call": null,
    "callFails": [

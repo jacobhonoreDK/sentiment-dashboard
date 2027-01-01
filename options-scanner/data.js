@@ -1,5 +1,5 @@
 window.SCANNER_DATA = {
- "generatedAt": "2027-01-01T00:38:39Z",
+ "generatedAt": "2027-01-01T08:22:26Z",
  "rules": {
   "dte_min": 30,
   "dte_max": 45,
@@ -45,13 +45,13 @@ window.SCANNER_DATA = {
    "ivr": 49.2,
    "ivrSource": "optionsanalysissuite.com, as of 2026-12-30",
    "put": {
-    "strike": 115.0,
+    "strike": 120.0,
     "exp": "2027-02-05",
-    "dte": 36,
-    "delta": -0.15,
-    "mid": 2.08,
-    "roc": 18.3,
-    "capital": 11500
+    "dte": 35,
+    "delta": -0.21,
+    "mid": 3.06,
+    "roc": 26.6,
+    "capital": 12000
    },
    "putFails": [
     "below 200-day SMA",
@@ -60,10 +60,10 @@ window.SCANNER_DATA = {
    "call": {
     "strike": 155.0,
     "exp": "2027-02-05",
-    "dte": 36,
+    "dte": 35,
     "delta": 0.22,
     "mid": 2.31,
-    "roc": 17.3,
+    "roc": 17.8,
     "capital": 13485
    },
    "callFails": [
@@ -119,10 +119,10 @@ window.SCANNER_DATA = {
    "put": {
     "strike": 405.0,
     "exp": "2027-02-05",
-    "dte": 36,
-    "delta": -0.17,
+    "dte": 35,
+    "delta": -0.16,
     "mid": 6.03,
-    "roc": 15.1,
+    "roc": 15.5,
     "capital": 40500
    },
    "putFails": [
@@ -130,12 +130,12 @@ window.SCANNER_DATA = {
     "RSI 45.2 too high for a put"
    ],
    "call": {
-    "strike": 505.0,
+    "strike": 510.0,
     "exp": "2027-02-05",
-    "dte": 36,
-    "delta": 0.25,
-    "mid": 7.32,
-    "roc": 16.2,
+    "dte": 35,
+    "delta": 0.23,
+    "mid": 6.6,
+    "roc": 15.1,
     "capital": 45731
    },
    "callFails": [
@@ -167,10 +167,10 @@ window.SCANNER_DATA = {
    "call": {
     "strike": 800.0,
     "exp": "2027-02-05",
-    "dte": 36,
+    "dte": 35,
     "delta": 0.21,
     "mid": 10.5,
-    "roc": 15.1,
+    "roc": 15.6,
     "capital": 70313
    },
    "callFails": [
@@ -256,10 +256,10 @@ window.SCANNER_DATA = {
    "put": {
     "strike": 340.0,
     "exp": "2027-02-05",
-    "dte": 36,
+    "dte": 35,
     "delta": -0.17,
     "mid": 6.7,
-    "roc": 20.0,
+    "roc": 20.6,
     "capital": 34000
    },
    "putFails": [
@@ -268,12 +268,12 @@ window.SCANNER_DATA = {
     "RSI 53.5 too high for a put"
    ],
    "call": {
-    "strike": 445.0,
+    "strike": 450.0,
     "exp": "2027-02-05",
-    "dte": 36,
-    "delta": 0.22,
-    "mid": 6.38,
-    "roc": 16.6,
+    "dte": 35,
+    "delta": 0.2,
+    "mid": 5.6,
+    "roc": 15.0,
     "capital": 38999
    },
    "callFails": [
@@ -328,10 +328,10 @@ window.SCANNER_DATA = {
    "put": {
     "strike": 230.0,
     "exp": "2027-02-05",
-    "dte": 36,
+    "dte": 35,
     "delta": -0.17,
     "mid": 5.3,
-    "roc": 23.4,
+    "roc": 24.0,
     "capital": 23000
    },
    "putFails": [
@@ -365,10 +365,10 @@ window.SCANNER_DATA = {
    "put": {
     "strike": 80.0,
     "exp": "2027-02-05",
-    "dte": 36,
+    "dte": 35,
     "delta": -0.2,
     "mid": 2.82,
-    "roc": 35.7,
+    "roc": 36.8,
     "capital": 8000
    },
    "putFails": [
@@ -379,10 +379,10 @@ window.SCANNER_DATA = {
    "call": {
     "strike": 120.0,
     "exp": "2027-02-05",
-    "dte": 36,
-    "delta": 0.18,
+    "dte": 35,
+    "delta": 0.17,
     "mid": 1.8,
-    "roc": 19.3,
+    "roc": 19.9,
     "capital": 9446
    },
    "callFails": [
@@ -439,10 +439,10 @@ window.SCANNER_DATA = {
    "put": {
     "strike": 3.5,
     "exp": "2027-02-05",
-    "dte": 36,
+    "dte": 35,
     "delta": -0.18,
     "mid": 0.18,
-    "roc": 53.6,
+    "roc": 55.1,
     "capital": 350
    },
    "putFails": [
@@ -454,10 +454,10 @@ window.SCANNER_DATA = {
    "call": {
     "strike": 6.0,
     "exp": "2027-02-05",
-    "dte": 36,
+    "dte": 35,
     "delta": 0.23,
     "mid": 0.16,
-    "roc": 37.5,
+    "roc": 38.6,
     "capital": 446
    },
    "callFails": [
@@ -485,10 +485,10 @@ window.SCANNER_DATA = {
    "put": {
     "strike": 64.0,
     "exp": "2027-02-05",
-    "dte": 36,
+    "dte": 35,
     "delta": -0.28,
     "mid": 2.74,
-    "roc": 43.4,
+    "roc": 44.6,
     "capital": 6400
    },
    "putFails": [
@@ -500,10 +500,10 @@ window.SCANNER_DATA = {
    "call": {
     "strike": 86.0,
     "exp": "2027-02-05",
-    "dte": 36,
-    "delta": 0.17,
+    "dte": 35,
+    "delta": 0.16,
     "mid": 1.06,
-    "roc": 15.4,
+    "roc": 15.9,
     "capital": 6996
    },
    "callFails": [
